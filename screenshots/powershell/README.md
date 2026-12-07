@@ -1,3 +1,3 @@
 # PowerShell Screenshots
 
-Screenshots documenting PowerShell commands and Active Directory employee account automation.
+Screenshots documenting PowerShell commands for automating account creation.

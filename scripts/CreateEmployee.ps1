@@ -32,12 +32,12 @@ $UserParams = @{
 }
 
 try { 
-New-ADUser @UserParams
+New-ADUser @UserParams -ErrorAction Stop
 
 #Add employee to department group
-Add-ADGroupMember -Identity "ns_IT" -Members $Username
+Add-ADGroupMember -Identity "ns_IT" -Members $Username -ErrorAction Stop
 
-Write-Host "Employee account created successfully!"
+Write-Host "Employee account created successfully!" 
 }
 
 catch { 

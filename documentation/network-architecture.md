@@ -11,8 +11,8 @@ Lab Environment
 | Domain  | northstar.local     |
 | Main Server   | Northstar-DC01     |
 | Main Server IP | 192.168.64.2   |
-| Window Client  | NorthStar-PC01  |
-| Window Client IP| 192.168.64.3    |
+| Windows Client  | NorthStar-PC01  |
+| Windows Client IP| 192.168.64.3    |
 | Virtualization  | UTM     |
 
 
@@ -38,7 +38,7 @@ The domain controller provides:
 Domain Structure
 --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
 
-##NORTHSTAR.local
+##northstar.local
 
   - Northstar Employees
 
@@ -58,7 +58,7 @@ The following commands were used to validate domain connectivity:
 
 - ipconfig /all
 
-- nslookup northstar. local
+- nslookup northstar.local
 
 - systeminfo
 ```

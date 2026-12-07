@@ -16,7 +16,7 @@ $Department = "IT"
 $Password = Read-Host "Enter temporary password" -AsSecureString
 
 #Find OU
-$OU = "OU=$Department,OU=Northstar Employees, DC=northstar,DC=local"
+$OU = "OU=$Department,OU=Northstar Employees,DC=northstar,DC=local"
 
 #create employee account
 $UserParams = @{

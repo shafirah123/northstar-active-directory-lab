@@ -2,7 +2,7 @@ Northstar Tech | Active Directory & Windows Server Lab
 
 Project Overview
 ----------------------------------------------------------------------------------------------------------------------------------------------
-This project simulates the administration of a small enterprise IT environment for a fictional company, Northstar Tech.
+This project simulates administration of a small enterprise IT environment for a fictional company, Northstar Tech.
 
 The objective was to build a centralized Windows domain environment that allows IT administrators to manage employee accounts, enforce security policies, control departmental file access, and automate administrative tasks.
 
@@ -61,12 +61,7 @@ Active Directory Structure
 The domain was organized using Organizational Units (OUs) to separate employees by department.
 
 northstar.local
-│
-└── Northstar Employees
-    ├── IT
-    ├── HR
-    ├── Finance
-    └── Marketing
+  -  Northstar Employees: IT - HR - Finance - Marketing
 
 Department security groups were created to manage access:
 
@@ -82,57 +77,60 @@ Project Implementation
 ----------------------------------------------------------------------------------------------------------------------------------------------
 
 
-1. Windows Server & Domain Controller
+1. Windows Server Configuration
 
-- Installed Windows Server 2022.
+  - Installed Windows Server 2022.
 
-- Configured the server name as Northstar-DC01.
+  - Renamed server to Northstar-DC01.
 
-- Installed Active Directory Domain Services.
+  - Configured Active Directory Domain Services.
 
-- Promoted the server to a domain server.
+  - Created the northstar.local domain.
 
-- Created the northstar.local domain.
+2. Active Directory Management
 
-- Configured DNS for domain name resolution.
+  - Created organizational units for four departments.
 
-2. Active Directory User Management
-----------------------------------------------------------------------------------------------------------------------------------------------
+  - Created department security groups.
 
-- Created Organizational Units.
+  - Created employee accounts.
 
-- Created employee accounts.
+3. Group Policy
 
-- Organized accounts by department.
+  - Configured domain password policies.
 
-- Created department-based security groups.
+  - Applied Group Policy to the Windows client.
 
-- Verified employee authentication using a domain-joined Windows 11 client.
+  - Validated policy application.
 
-3. Group Policy Management
-----------------------------------------------------------------------------------------------------------------------------------------------
+4. File Sharing and Permissions
 
-- Created and configured Group Policy Objects.
+  - Created department-specific shared folders.
 
-- Configured password and account security settings.
+  - Configured NTFS permissions.
 
-- Applied Group Policy to the employee environment.
+  - Configured network share permissions.
 
-- Used gpupdate /force to refresh policies.
+  - Tested authorized and restricted access.
 
-- Used gpresult /r to verify applied policies.
+5. PowerShell Automation
 
-4. Departmental File Sharing & Permissions
+  - Created a PowerShell script to automate employee account creation.
+
+  - Automated account placement in the appropriate OU.
+
+  - Added employees to department security groups.
+
+Verified account creation.
 ----------------------------------------------------------------------------------------------------------------------------------------------
 
 Created a centralized company directory:
 
 C:\CompanyData
-│
-|── IT
-├── HR
-├── Finance
-└── Marketing
+ - IT
+ - HR
+ - Finance
+ - Marketing
 
 Configured departmental security groups with Modify permissions on the folders.
 
@@ -226,9 +224,7 @@ Security Notes
 
 This is a simulated lab environment using fictional employees and a private test domain.
 
-No production credentials, real employee information, or sensitive infrastructure details should be published.
-
-Any scripts uploaded to this repository should be reviewed to remove hardcoded passwords before publication.
+This is all fake!
 
 Project Status
 ----------------------------------------------------------------------------------------------------------------------------------------------

@@ -77,7 +77,7 @@ Project Implementation
 ----------------------------------------------------------------------------------------------------------------------------------------------
 
 
-1. Windows Server Configuration
+**1. Windows Server Configuration**
 
   - Installed Windows Server 2022.
 
@@ -87,7 +87,7 @@ Project Implementation
 
   - Created the northstar.local domain.
 
-2. Active Directory Management
+**2. Active Directory Management**
 
   - Created organizational units for four departments.
 
@@ -95,7 +95,7 @@ Project Implementation
 
   - Created employee accounts.
 
-3. Group Policy
+**3. Group Policy**
 
   - Configured domain password policies.
 
@@ -103,7 +103,7 @@ Project Implementation
 
   - Validated policy application.
 
-4. File Sharing and Permissions
+**4. File Sharing and Permissions**
 
   - Created department-specific shared folders.
 
@@ -113,7 +113,7 @@ Project Implementation
 
   - Tested authorized and restricted access.
 
-5. PowerShell Automation
+**5. PowerShell Automation**
 
   - Created a PowerShell script to automate employee account creation.
 
@@ -125,7 +125,7 @@ Project Implementation
 Testing & Validation
 ----------------------------------------------------------------------------------------------------------------------------------------------
 
-The following tests were performed:
+**The following tests were performed:**
 
 | Test | Results |
 | -------- | -------- |
@@ -136,8 +136,42 @@ The following tests were performed:
 | Group Policy   | Successful     |
 | Departmental file sharing   | Successful     |
 | Department access restrictions   | Successful     |
-| Powershell employee creation    | Successful     |
+| PowerShell employee creation    | Successful     |
 
+Troubleshooting
+----------------------------------------------------------------------------------------------------------------------------------------------
+
+During the lab setup, I encountered DNS configuration and domain discovery issues while connecting the Windows 11 client to the Active Directory domain.
+
+**Issue 1:** Client DNS Configuration
+
+**Problem:** The Windows 11 client was not consistently resolving the `northstar.local` domain. The client initially showed an IPv6 link-local DNS server instead of the main server IPv4 address.
+
+**Resolution:**
+- Identified the domain controller's IPv4 address as `192.168.64.2`.
+- Updated the Windows 11 client's Ethernet DNS configuration to use `192.168.64.2`.
+- Verified that the client could resolve the domain and domain main server hostname.
+
+**Validation commands:**
+
+```powershell
+nslookup northstar.local
+nslookup Northstar-DC01.northstar.local 192.168.64.2
+nltest /dsgetdc:northstar.local /force
+```
+
+**Result:** DNS resolution and domain controller discovery were successful.
+
+### Issue 2: Active Directory Domain Discovery
+
+**Problem:** The Windows 11 client initially experienced difficulty locating the Active Directory domain controller.
+
+**Resolution:**
+- Verified the client and server network configuration.
+- Corrected the client's DNS settings.
+- Rechecked domain controller discovery using `nltest`.
+
+**Result:** The client successfully located the domain controller and joined the `northstar.local` domain.
 Skills Demonstrated
 ----------------------------------------------------------------------------------------------------------------------------------------------
 
@@ -162,7 +196,7 @@ Skills Demonstrated
 - IT Documentation and Troubleshooting
 
 
-Project Screenshots:
+Project Screenshots/Links:
 ----------------------------------------------------------------------------------------------------------------------------------------------
 
 ## Project Screenshots
@@ -180,6 +214,13 @@ Project Screenshots:
 
 ### PowerShell Automation
 ![Employee Account Automation](screenshots/powershell/powershell-creation.png)
+
+## Project Documentation
+
+Additional technical documentation for this lab:
+
+- [Network Architecture](documentation/network-architecture.md) – Overview of the lab network, server, client, and domain configuration.
+- [Implementation Notes](documentation/notes.md) – Notes documenting the configuration and implementation process.
 
 Security Notes
 ----------------------------------------------------------------------------------------------------------------------------------------------

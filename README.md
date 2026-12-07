@@ -2,20 +2,17 @@ Northstar Tech | Active Directory & Windows Server Lab
 
 Project Overview
 ----------------------------------------------------------------------------------------------------------------------------------------------
-This project simulates administration of a small enterprise IT environment for a fictional company, Northstar Tech.
+This project simulates administration of a small IT environment for a fictional company, Northstar Tech.
 
-The objective was to build a centralized Windows domain environment that allows IT administrators to manage employee accounts, enforce security policies, control departmental file access, and automate administrative tasks.
+The objective was to build a Windows domain environment that allows IT administrators to manage employee accounts, enforce security policies, control departmental file access, and automate administrative tasks.
 
-The lab was built with Windows Server 2022 and Windows 11 virtual machines running in UTM on an Apple Silicon Mac
+The lab was built with Windows Server 2022 and Windows 11 virtual machines running in UTM on an Apple Mac. 
 
 Business Scenario
 ----------------------------------------------------------------------------------------------------------------------------------------------
 
 Northstar Tech has approximately 50 employees across four departments:
 
-Department
-
-Employees
 ___________
 
 | Department | Employees | 
@@ -29,7 +26,7 @@ ___________
 
 The company needed a  system to manage employee authentication, department resources, and overall security.
 
-I have designed and implemented an Active Directory environment to address these requirements.
+I have designed and implemented an Active Directory environment to solve this problem.
 
 Technologies & Tools
 ----------------------------------------------------------------------------------------------------------------------------------------------
@@ -47,7 +44,7 @@ Lab Architecture
 ----------------------------------------------------------------------------------------------------------------------------------------------
 | Component | Configuration | 
 | -------- | -------- | 
-| Main Server   | Northstar-DC01     | 
+| Main Computer   | Northstar-DC01     | 
 | Client Computer   | NorthStar-PC01     | 
 | Domain Name   | northstar.local     | 
 | Server IP  | 192.168.64.2     | 
@@ -90,7 +87,7 @@ Project Implementation
 
   - Installed Windows Server 2022.
 
-  - Renamed server to Northstar-DC01.
+  - Renameed server to Northstar-DC01.
 
   - Configured Active Directory Domain Services.
 
@@ -110,7 +107,7 @@ Project Implementation
 
   - Applied Group Policy to the Windows client.
 
-  - Validated policy application.
+  - Validate policy application.
 
 ### 4. File Sharing and Permissions
 

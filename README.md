@@ -209,7 +209,7 @@ Skills Demonstrated
 Project Screenshots/Links:
 ----------------------------------------------------------------------------------------------------------------------------------------------
 
-## Project Screenshots
+**Project Screenshots**
 
 ### Active Directory
 ![Active Directory Structure](screenshots/active-directory/all-ou.png)

@@ -6,7 +6,7 @@ This project simulates administration of a small enterprise IT environment for a
 
 The objective was to build a centralized Windows domain environment that allows IT administrators to manage employee accounts, enforce security policies, control departmental file access, and automate administrative tasks.
 
-The lab was built with Windows Server 2022 and Windows 11 virtual machines running in UTM on an Apple Silicon Mac.m
+The lab was built with Windows Server 2022 and Windows 11 virtual machines running in UTM on an Apple Silicon Mac
 
 Business Scenario
 ----------------------------------------------------------------------------------------------------------------------------------------------
@@ -132,7 +132,7 @@ The following tests were performed:
 | AD Domain Created    | Successful     |
 | DNS domain resolution    | Successful     |
 | Windows 11 domain joining | Successful     |
-| Employee domain authoentication  | Successful     |
+| Employee domain authentication  | Successful     |
 | Group Policy   | Successful     |
 | Departmental file sharing   | Successful     |
 | Department access restrictions   | Successful     |

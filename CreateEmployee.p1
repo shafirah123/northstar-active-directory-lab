@@ -19,7 +19,7 @@ $UserParams = @{
     UserPrincipalName = "$Username@northstar.local"
     Path = $OU
     AccountPassword = $Password
-    Enable = $true
+    Enabled = $true
     ChangePasswordAtLogon = $true
 }
 

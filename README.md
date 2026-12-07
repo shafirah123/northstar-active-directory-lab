@@ -65,13 +65,13 @@ northstar.local
 
 Department security groups were created to manage access:
 
-- ns_IT
+ - ns_IT
 
-- ns_HR
+ - ns_HR
 
-- ns_Finance
+ - ns_Finance
 
-- ns_Marketing
+ - ns_Marketing
 
 Project Implementation
 ----------------------------------------------------------------------------------------------------------------------------------------------
@@ -121,41 +121,6 @@ Project Implementation
 
   - Added employees to department security groups.
 
-Verified account creation.
-----------------------------------------------------------------------------------------------------------------------------------------------
-
-Created a centralized company directory:
-
-C:\CompanyData
- - IT
- - HR
- - Finance
- - Marketing
-
-Configured departmental security groups with Modify permissions on the folders.
-
-Administrators have Full Control.
-
-Created a network share that employees could access from domain-joined computers.
-
-Tested departmental access to verify that employees could access their authorized resources while being restricted from other departments' folders.
-
-
-----------------------------------------------------------------------------------------------------------------------------------------------
-
-Created a PowerShell script to automate Active Directory employee account creation.
-
-The script:
-
-- Creating employee accounts.
-
-- Assigning usernames and passwords.
-
-- Placing employees in the appropriate OU.
-
-- Adding employees to departmental security groups.
-
-- Example employee created through automation: a.ross
 
 Testing & Validation
 ----------------------------------------------------------------------------------------------------------------------------------------------
@@ -197,31 +162,20 @@ Skills Demonstrated
 - IT Documentation and Troubleshooting
 
 
-Planned Screenshots:
+Project Screenshots:
 ----------------------------------------------------------------------------------------------------------------------------------------------
 
-Windows Server and Domain Controller.
-
-Active Directory Organizational Units.
-
-Department Security Groups.
-
-Group Policy Management.
-
-Domain-joined Windows 11 client.
-
-Departmental folder permissions.
-
-Successful employee authentication.
-
-PowerShell automation script and results.
+screenshots/active-directory/
+screenshots/group-policy/
+screenshots/permissions/
+screenshots/powershell/
 
 Security Notes
 ----------------------------------------------------------------------------------------------------------------------------------------------
 
-This is a simulated lab environment using fictional employees and a private test domain.
+This project was developed in an isolated virtual lab environment using fictional employee information and a test domain.
 
-This is all fake!
+Passwords and credentials should not be stored in publicly accessible scripts or documentation.
 
 Project Status
 ----------------------------------------------------------------------------------------------------------------------------------------------

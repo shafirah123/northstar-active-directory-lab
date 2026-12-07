@@ -49,9 +49,9 @@ Lab Architecture
 | -------- | -------- | 
 | Main Server   | Northstar-DC01     | 
 | Client Computer   | NorthStar-PC01     | 
-| Domain Name   | north.local     | 
+| Domain Name   | northstar.local     | 
 | Server IP  | 192.168.64.2     | 
-| OS Main   | Window Server 2022     | 
+| OS Main   | Windows Server 2022     | 
 | OS Client   | Windows 11     | 
  
 
@@ -140,7 +140,7 @@ Created a network share that employees could access from domain-joined computers
 
 Tested departmental access to verify that employees could access their authorized resources while being restricted from other departments' folders.
 
-5. PowerShell Automation
+
 ----------------------------------------------------------------------------------------------------------------------------------------------
 
 Created a PowerShell script to automate Active Directory employee account creation.
@@ -155,7 +155,7 @@ The script:
 
 - Adding employees to departmental security groups.
 
-- Example employee created through automation: ....
+- Example employee created through automation: a.ross
 
 Testing & Validation
 ----------------------------------------------------------------------------------------------------------------------------------------------
@@ -164,14 +164,14 @@ The following tests were performed:
 
 | Test | Results |
 | -------- | -------- |
-| AD Domain Created    | Sucessful     |
-| DNS domain resolution    | Sucessful     |
+| AD Domain Created    | Successful     |
+| DNS domain resolution    | Successful     |
 | Windows 11 domain joining | Successful     |
-| Employee domain authoentication  | Sucessful     |
-| Group Policy   | Sucessful     |
-| Departmental file sharing   | Sucessful     |
-| Department access restrictions   | Sucessful     |
-| Powershell employee creation    | Sucessful     |
+| Employee domain authoentication  | Successful     |
+| Group Policy   | Successful     |
+| Departmental file sharing   | Successful     |
+| Department access restrictions   | Successful     |
+| Powershell employee creation    | Successful     |
 
 Skills Demonstrated
 ----------------------------------------------------------------------------------------------------------------------------------------------
@@ -196,11 +196,8 @@ Skills Demonstrated
 
 - IT Documentation and Troubleshooting
 
-Project Screenshots
 
-Screenshots will be added here to demonstrate the completed lab configuration and testing.
-
-Planned screenshots:
+Planned Screenshots:
 ----------------------------------------------------------------------------------------------------------------------------------------------
 
 Windows Server and Domain Controller.

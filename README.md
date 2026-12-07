@@ -168,18 +168,18 @@ Project Screenshots:
 ## Project Screenshots
 
 ### Active Directory
-![Active Directory Structure](screenshots/active-directory/active-directory-ous.png)
+![Active Directory Structure](screenshots/active-directory/all-ou.png)
 
 ### Group Policy
-![Group Policy Configuration](screenshots/group-policy/group-policy.png)
+![Group Policy Configuration](screenshots/group-policy/group-p.png)
 
 ### File Sharing and Permissions
-![Department Shared Folders](screenshots/permissions/shared-folders.png)
+![Department Shared Folders](screenshots/permissions/pc01-shared.png)
 
-![Access Restrictions](screenshots/permissions/access-restrictions.png)
+![Access Restrictions](screenshots/permissions/access-restricted-pc.png)
 
 ### PowerShell Automation
-![Employee Account Automation](screenshots/powershell/powershell-automation.png)
+![Employee Account Automation](screenshots/powershell/powershell-creation.png)
 
 Security Notes
 ----------------------------------------------------------------------------------------------------------------------------------------------

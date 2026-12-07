@@ -172,6 +172,7 @@ nltest /dsgetdc:northstar.local /force
 - Rechecked domain controller discovery using `nltest`.
 
 **Result:** The client successfully located the domain controller and joined the `northstar.local` domain.
+
 Skills Demonstrated
 ----------------------------------------------------------------------------------------------------------------------------------------------
 

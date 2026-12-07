@@ -230,7 +230,7 @@ Project Screenshots/Links:
 Additional technical documentation for this lab:
 
 - [Network Architecture](documentation/network-architecture.md) – Overview of the lab network, server, client, and domain configuration.
-- [Implementation Notes](documentation/implemenation-notes.md) – Notes documenting the configuration and implementation process.
+- [Implementation Notes](documentation/implementation-notes.md) – Notes documenting the configuration and implementation process.
 
 Security Notes
 ----------------------------------------------------------------------------------------------------------------------------------------------

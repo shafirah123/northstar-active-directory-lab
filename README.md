@@ -6,7 +6,7 @@ This project simulates the administration of a small enterprise IT environment f
 
 The objective was to build a centralized Windows domain environment that allows IT administrators to manage employee accounts, enforce security policies, control departmental file access, and automate administrative tasks.
 
-The lab was built with Windows Server 2022 and Windows 11 virtual machines running in UTM on an Apple Silicon Mac.
+The lab was built with Windows Server 2022 and Windows 11 virtual machines running in UTM on an Apple Silicon Mac.m
 
 Business Scenario
 ----------------------------------------------------------------------------------------------------------------------------------------------

@@ -11,7 +11,7 @@ Lab Environment
 | Main Server   | Northstar-DC01     |
 | Main Server IP | 192.168.64.2   |
 | Window Client  | NorthStar-PC01  |
-| Window Client IP| 192.168.64.2    |
+| Window Client IP| 192.168.64.3    |
 | Virtualization  | UTM     |
 
 

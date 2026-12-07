@@ -129,7 +129,7 @@ Created a centralized company directory:
 
 C:\CompanyData
 │
-├── IT
+|── IT
 ├── HR
 ├── Finance
 └── Marketing

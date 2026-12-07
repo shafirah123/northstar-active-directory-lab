@@ -1,3 +1,0 @@
-# Group Policy Screenshots
-
-Screenshots showing domain Group Policy configuration, password policies, and policy application in Windows

@@ -60,24 +60,33 @@ Active Directory Structure
 
 The domain was organized using Organizational Units (OUs) to separate employees by department.
 
-northstar.local
-  -  Northstar Employees: IT - HR - Finance - Marketing
 
+**northstar.local**
+
+Northstar Employees:
+    - IT
+    - HR
+    - Finance
+    - Marketing
+
+
+```
 Department security groups were created to manage access:
 
- - ns_IT
+   - ns_IT
 
- - ns_HR
+   - ns_HR
 
- - ns_Finance
+   - ns_Finance
 
- - ns_Marketing
-
+   - ns_Marketing
+```
+  
 Project Implementation
 ----------------------------------------------------------------------------------------------------------------------------------------------
 
 
-**1. Windows Server Configuration**
+### 1. Windows Server Configuration
 
   - Installed Windows Server 2022.
 
@@ -87,7 +96,7 @@ Project Implementation
 
   - Created the northstar.local domain.
 
-**2. Active Directory Management**
+### 2. Active Directory Management
 
   - Created organizational units for four departments.
 
@@ -95,7 +104,7 @@ Project Implementation
 
   - Created employee accounts.
 
-**3. Group Policy**
+### 3. Group Policy
 
   - Configured domain password policies.
 
@@ -103,7 +112,7 @@ Project Implementation
 
   - Validated policy application.
 
-**4. File Sharing and Permissions**
+### 4. File Sharing and Permissions
 
   - Created department-specific shared folders.
 
@@ -113,7 +122,7 @@ Project Implementation
 
   - Tested authorized and restricted access.
 
-**5. PowerShell Automation**
+### 5. PowerShell Automation
 
   - Created a PowerShell script to automate employee account creation.
 
@@ -143,7 +152,7 @@ Troubleshooting
 
 During the lab setup, I encountered DNS configuration and domain discovery issues while connecting the Windows 11 client to the Active Directory domain.
 
-**Issue 1:** Client DNS Configuration
+### Issue 1: Client DNS Configuration
 
 **Problem:** The Windows 11 client was not consistently resolving the `northstar.local` domain. The client initially showed an IPv6 link-local DNS server instead of the main server IPv4 address.
 

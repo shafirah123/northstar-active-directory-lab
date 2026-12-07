@@ -53,7 +53,7 @@ Lab Architecture
 | Server IP  | 192.168.64.2     | 
 | OS Main   | Window Server 2022     | 
 | OS Client   | Windows 11     | 
-
+ 
 
 Active Directory Structure
 ----------------------------------------------------------------------------------------------------------------------------------------------

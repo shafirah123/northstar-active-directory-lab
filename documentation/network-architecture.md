@@ -1,6 +1,7 @@
 Northstar Technologies Network Architecture
 --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
 
+
 Lab Environment
 --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
 
@@ -20,6 +21,7 @@ Network Overview
 
 The lab uses a Windows Server 2022 domain controller to manage a Windows 11 client.
 
+```
 The domain controller provides:
 
 - Active Directory Domain Services
@@ -31,12 +33,12 @@ The domain controller provides:
 - Group Policy management
 
 - Department-based file access/sharing
-
+```
 
 Domain Structure
 --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
 
-NORTHSTAR.local
+##NORTHSTAR.local
 
   - Northstar Employees
 
@@ -51,6 +53,7 @@ NORTHSTAR.local
 Network Validation
 --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
 
+```
 The following commands were used to validate domain connectivity:
 
 - ipconfig /all
@@ -58,5 +61,5 @@ The following commands were used to validate domain connectivity:
 - nslookup northstar. local
 
 - systeminfo
-
+```
 The Windows 11 client successfully joined the main server domain

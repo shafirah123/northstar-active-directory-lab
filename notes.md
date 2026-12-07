@@ -6,7 +6,7 @@ Project Implementation
 
     - Installed Windows Server 2022.
 
-    - Renamed server to Northstar-DC01.
+    - Renamed server to Northstar-DC01. 
 
     - Configured Active Directory Domain Services.
   

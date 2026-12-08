@@ -1,15 +1,14 @@
 # Northstar Tech | Active Directory and Windows Server Lab
 
 ## Project Overview
-----------------------------------------------------------------------------------------------------------------------------------------------
+
 This project simulates administration of a small IT environment for a fictional company, Northstar Tech.
 
 The objective was to build a Windows domain environment that allows IT administrators to manage employee accounts, enforce security policies, control departmental file access, and automate administrative tasks.
 
-The lab was built with Windows Server 2022 and Windows 11 virtual machines running in UTM on an Apple Mac. 
+The lab used Windows Server 2022 and Windows 11 virtual machines running in UTM on an Apple Mac. 
 
-Business Scenario
-----------------------------------------------------------------------------------------------------------------------------------------------
+## Business Scenario
 
 Northstar Tech has approximately 50 employees across four departments:
 
@@ -28,8 +27,8 @@ The company needed a  system to manage employee authentication, department resou
 
 I have designed and implemented an Active Directory environment to solve this problem.
 
-Technologies & Tools
-----------------------------------------------------------------------------------------------------------------------------------------------
+## Technologies & Tools
+
 - Windows Server 2022
 - Windows 11
 - Active Directory Domain Services
@@ -40,8 +39,8 @@ Technologies & Tools
 - UTM Virtualization
 - Windows File Sharing
 
-Lab Architecture
-----------------------------------------------------------------------------------------------------------------------------------------------
+## Lab Architecture
+
 | Component | Configuration | 
 | -------- | -------- | 
 | Main Computer   | Northstar-DC01     | 
@@ -52,8 +51,7 @@ Lab Architecture
 | OS Client   | Windows 11     | 
  
 
-Active Directory Structure
-----------------------------------------------------------------------------------------------------------------------------------------------
+## Active Directory Structure
 
 The domain was organized using Organizational Units (OUs) to separate employees by department.
 
@@ -79,9 +77,7 @@ Department security groups were created to manage access:
    - ns_Marketing
 ```
   
-Project Implementation
-----------------------------------------------------------------------------------------------------------------------------------------------
-
+## Project Implementation
 
 ### 1. Windows Server Configuration
 
@@ -128,8 +124,7 @@ Project Implementation
   - Added employees to department security groups.
 
 
-Testing & Validation
-----------------------------------------------------------------------------------------------------------------------------------------------
+## Testing & Validation
 
 **The following tests were performed:**
 
@@ -144,8 +139,7 @@ Testing & Validation
 | Department access restrictions   | Successful     |
 | PowerShell employee creation    | Successful     |
 
-Troubleshooting
-----------------------------------------------------------------------------------------------------------------------------------------------
+## Troubleshooting
 
 During the lab setup, I encountered DNS configuration and domain discovery issues while connecting the Windows 11 client to the Active Directory domain.
 
@@ -179,8 +173,7 @@ nltest /dsgetdc:northstar.local /force
 
 **Result:** The client successfully located the domain controller and joined the `northstar.local` domain.
 
-Skills Demonstrated
-----------------------------------------------------------------------------------------------------------------------------------------------
+## Skills Demonstrated
 
 - Windows Server Administration
 
@@ -203,8 +196,7 @@ Skills Demonstrated
 - IT Documentation and Troubleshooting
 
 
-Project Screenshots/Links:
-----------------------------------------------------------------------------------------------------------------------------------------------
+## Project Screenshots/Links:
 
 **Project Screenshots**
 
@@ -229,20 +221,17 @@ Additional technical documentation for this lab:
 - [Network Architecture](documentation/network-architecture.md) – Overview of the lab network, server, client, and domain configuration.
 - [Implementation Notes](documentation/implementation-notes.md) – Notes documenting the configuration and implementation process.
 
-Security Notes
-----------------------------------------------------------------------------------------------------------------------------------------------
+## Security Notes
 
 This project was developed in an isolated virtual lab environment using fictional employee information and a test domain.
 
 Passwords and credentials should not be stored in publicly accessible scripts or documentation.
 
 Project Status
-----------------------------------------------------------------------------------------------------------------------------------------------
 
 Completed: Core Active Directory, DNS, Group Policy, departmental permissions, domain authentication, and employee account automation.
 
-Future Improvements:
-----------------------------------------------------------------------------------------------------------------------------------------------
+## Future Improvements:
 
 Automate bulk employee creation from a CSV file.
 

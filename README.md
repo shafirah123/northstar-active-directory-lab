@@ -1,6 +1,6 @@
-Northstar Tech | Active Directory & Windows Server Lab
+# Northstar Tech | Active Directory and Windows Server Lab
 
-Project Overview
+## Project Overview
 ----------------------------------------------------------------------------------------------------------------------------------------------
 This project simulates administration of a small IT environment for a fictional company, Northstar Tech.
 

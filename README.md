@@ -242,3 +242,11 @@ Generate Active Directory user reports.
 Expand Group Policy testing.
 
 Document backup and recovery procedures.
+
+## Author
+
+**Shafirah Lamerique**
+
+Information Technology | Active Directory | Window Servers
+
+University of Massachusetts Boston

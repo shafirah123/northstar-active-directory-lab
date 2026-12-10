@@ -250,3 +250,6 @@ Document backup and recovery procedures.
 Information Technology | Active Directory | Window Servers
 
 University of Massachusetts Boston
+
+- [LinkedIn](https://www.linkedin.com/in/shafirah-lamerique-a35465242)
+- [GitHub](https://github.com/shafirah123)
